@@ -1,0 +1,17 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "Dalston's solutions to the 2026 advent of code problems."
+readme = "README.md"
+authors = [
+    { name = "Dalston Ward", email = "ward.dalston@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+advent-of-code-2026 = "advent_of_code_2026:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
